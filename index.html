@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Studio | WeIntern Task 3</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav class="container nav">
+            <h2 class="logo"><span>&#9733;</span> CSS Studio<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#flexbox">Flexbox</a></li>
+                <li><a href="#grid">Grid</a></li>
+                <li><a href="#animation">Animation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+<section class="hero" id="home">
+    <div class="container">
+
+        <p class="tag">WEINTERN • WEEK 1 • TASK 3</p>
+
+        <h1>Explore the Power of CSS Layouts</h1>
+
+        <p class="hero-text">
+            Discover how Flexbox, CSS Grid and animations
+            work together to create beautiful and responsive
+            web layouts.
+        </p>
+
+        <a href="#flexbox" class="btn">Explore Challenges</a>
+
+        <div class="spinner" id="loadingSpinner"
+             role="status" aria-label="Loading"></div>
+    </div>
+</section>
+
+        <section class="section container" id="flexbox">
+
+            <p class="tag">CHALLENGE 01</p>
+            <h2>Flexbox Layout Task</h2>
+
+            <p class="description">
+                Three feature cards arranged using CSS Flexbox.
+                Resize the screen to see them stack vertically.
+            </p>
+
+            <div class="flex-cards">
+
+                <article class="card">
+                    <div class="card-icon">&#9733;</div>
+                    <h3>Creative Design</h3>
+                    <p>
+                        To build attractive layouts with proper alignment, spacing and flexibility.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">&#10004;</div>
+                    <h3>Responsive Layout</h3>
+                    <p>
+                        Create layouts that adapt smoothly
+                        to different screen sizes.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">&#10022;</div>
+                    <h3>Easy Alignment</h3>
+                    <p>
+                        Arrange elements neatly using
+                        Flexbox alignment and spacing.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <section class="section grid-section" id="grid">
+            <div class="container">
+
+                <p class="tag">CHALLENGE 02</p>
+                <h2>Grid Layout Task</h2>
+
+                <p class="description">
+                    A six item grid gallery created using
+                    CSS Grid with responsive columns.
+                </p>
+
+                <div class="grid-cards">
+
+                    <article class="grid-item">
+                        <span>01</span>
+                        <h3>Web Design</h3>
+                        <p>Creative and clean interfaces.</p>
+                    </article>
+
+                    <article class="grid-item">
+                        <span>02</span>
+                        <h3>Development</h3>
+                        <p>Turning ideas into websites.</p>
+                    </article>
+
+                    <article class="grid-item">
+                        <span>03</span>
+                        <h3>Technology</h3>
+                        <p>Exploring modern technologies.</p>
+                    </article>
+
+                    <article class="grid-item">
+                        <span>04</span>
+                        <h3>Innovation</h3>
+                        <p>Finding smarter solutions.</p>
+                    </article>
+
+                    <article class="grid-item">
+                        <span>05</span>
+                        <h3>Creativity</h3>
+                        <p>Designing with imagination.</p>
+                    </article>
+
+                    <article class="grid-item">
+                        <span>06</span>
+                        <h3>Experience</h3>
+                        <p>Building user-friendly experiences.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+<section class="section container" id="animation">
+
+    <p class="tag">CHALLENGE 03</p>
+    <h2>Animation Task</h2>
+
+    <p class="description">
+        Explore smooth CSS animations using loading effects,
+        fade-in transitions and interactive buttons.
+    </p>
+
+    <div class="animation-box">
+
+        <h3>Simple Animations to improve the overall user experience!</h3>
+        <button class="btn" id="loadBtn" type="button">
+    Home Page
+</button>
+    </div>
+
+</section>
+
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Designed and Developed by Anika Patrick</p>
+            <p>WeIntern | Week 1 - Task 3</p>
+            <p>&copy; 2026 CSS Studio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
