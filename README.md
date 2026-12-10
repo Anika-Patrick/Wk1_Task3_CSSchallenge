@@ -59,5 +59,6 @@ Email ID: anikapatrick13015@gmail.com
 GitHub: https://github.com/Anika-Patrick
 
 7. Live Website:
+   https://anika-patrick.github.io/Wk1_Task3_CSSchallenge/
 
 Developed by Anika Patrick as the part of the Week 1 WeIntern Internship Assignment.
