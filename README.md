@@ -23,15 +23,22 @@ VS Code – Writing and editing the code.
 GitHub – Source code hosting and repository management.
 
 4. Project Structure:
-weintern-task-3-css-challenge/
+Wk1_Task3_CSS_Studio/
+│
+├── screenshots/
+│   ├── Screenshot1-flexboxDesign.png
+│   ├── Screenshot2-FlexboxMobile.png
+│   ├── Screenshot3-Grid.png
+│   ├── Screenshot4-Animation.png
+│   ├── Screenshot5-Spinner.png
+│   └── Screenshot6-Fade-in.png
 │
 ├── index.html
-├── style.css
+├── README.md
 ├── script.js
-│
-└── README.md
+└── style.css
 
-5. Setup Instructions:
+6. Setup Instructions:
 
 Step 1: Clone the repository:
 git clone https://github.com/Anika-Patrick/weintern-task-3-css-challenge.git
